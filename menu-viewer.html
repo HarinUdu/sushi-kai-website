@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#091412"><meta name="description" content="Browse the complete Sushi Kai and Bamboo Garden menus online.">
+<title>Menu reader | Sushi Kai</title><link rel="icon" href="assets/logo.webp"><link rel="stylesheet" href="styles.css"><script src="menu-viewer.js" defer></script>
+</head>
+<body class="menu-reader-page">
+<a class="skip" href="#reader">Skip to menu</a>
+<header class="reader-header"><div class="shell reader-header-inner"><a class="logo" href="index.html#home" aria-label="Sushi Kai home"><img src="assets/logo.webp" alt="Sushi Kai logo"></a><a class="reader-back" href="index.html#menu">Back to menus</a><a class="btn small outline" id="reader-reserve" href="index.html?reserve=choose#contact">Reserve a table</a></div></header>
+<main id="reader" class="shell reader-main">
+ <div class="reader-title-row"><div><p class="eyebrow dark"><span></span> Our menu <span class="kanji">献立</span></p><h1 id="reader-title">Sushi Kai</h1></div><div class="reader-links"><a class="reader-brand selected" id="kai-link" href="?restaurant=kai" aria-current="page">Sushi Kai</a><a class="reader-brand" id="bamboo-link" href="?restaurant=bamboo">Bamboo Garden</a></div></div>
+ <div class="reader-shell">
+  <div class="reader-toolbar">
+   <div class="reader-pagination"><button id="prev-page" type="button" class="reader-control" aria-label="Previous page">Previous</button><label for="page-number" class="reader-page-label">Page <select id="page-number" aria-label="Select menu page"></select><span id="page-total"> / 20</span></label><button id="next-page" type="button" class="reader-control" aria-label="Next page">Next</button></div>
+   <div class="reader-options"><button class="reader-control zoom-control" type="button" id="zoom-out" aria-label="Zoom out">−</button><button class="reader-control zoom-level" type="button" id="reset-zoom" aria-label="Reset zoom">100%</button><button class="reader-control zoom-control" type="button" id="zoom-in" aria-label="Zoom in">+</button><a id="open-pdf" class="reader-pdf" target="_blank" rel="noopener" href="assets/menus/kai-menu.pdf">Open PDF</a></div>
+  </div>
+  <div class="reader-frame" id="reader-frame" tabindex="0" aria-label="Menu page, scroll or zoom to read"><img id="reader-image" width="1850" height="2616" src="assets/menus/kai/page-01.webp" alt="Sushi Kai menu, page 1 of 20" fetchpriority="high"><p id="reader-error" hidden>Unable to load this page. Use Open PDF to view the menu.</p></div>
+  <div class="reader-footer"><span id="page-status" aria-live="polite">Page 1 of 20</span><div><button class="reader-control" type="button" id="bottom-prev">Previous page</button><button class="reader-control" type="button" id="bottom-next">Next page</button></div></div>
+ </div>
+ <noscript><p>Open the original menu to read all pages: <a href="assets/menus/kai-menu.pdf">Sushi Kai PDF</a> · <a href="assets/menus/bamboo-menu.pdf">Bamboo Garden PDF</a></p></noscript>
+</main>
+<footer class="reader-site-footer"><div class="shell footer-bottom"><span>© Sushi Kai</span><a href="index.html#menu">Back to restaurant website</a></div></footer>
+</body>
+</html>

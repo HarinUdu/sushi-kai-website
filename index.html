@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Discover Sushi Kai's Japanese fusion cuisine and The Bamboo Garden in Sri Lanka. Explore our menu and request a table reservation.">
+<meta name="theme-color" content="#091412"><title>Sushi Kai | Japanese Fusion Cuisine · Sri Lanka</title>
+<link rel="icon" href="assets/logo.webp"><link rel="stylesheet" href="styles.css">
+<script src="restaurant-data.js" defer></script>
+<script src="app.js" defer></script>
+<script src="intro.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<section id="cover" class="entrance" aria-label="Welcome to Sushi Kai">
+<div class="entrance-stage" id="entrance-stage">
+  <div class="entrance-frame" aria-hidden="true"></div>
+  <div class="entrance-top">
+    <span class="entrance-location">Japanese fusion cuisine <i></i> Sri Lanka</span>
+    <div class="entrance-actions"><a class="entrance-menu" href="#menu">View menu</a><button class="entrance-reserve" type="button" data-reserve="choose">Reserve a table</button></div>
+  </div>
+  <div class="entrance-fallback" role="img" aria-label="Sushi Kai"><img src="assets/entrance/dragon.png" alt=""><img src="assets/entrance/wordmark.png" alt=""></div>
+  <canvas id="entrance-canvas" class="entrance-canvas" role="img" aria-label="Sushi Kai logo with a teal dragon that uncoils and reassembles as you scroll"></canvas>
+  <div class="entrance-line entrance-prompt" id="entrance-l0" aria-hidden="true">Scroll to wake the dragon<span class="entrance-scroll-icon"><i></i></span></div>
+  <div class="entrance-line" id="entrance-l1" aria-hidden="true">Born of the tide</div>
+  <div class="entrance-line" id="entrance-l2" aria-hidden="true">Carried to your table</div>
+  <div class="entrance-progress" aria-hidden="true"><span></span></div>
+  <a class="entrance-skip" href="#home">Skip intro</a>
+</div>
+</section>
+<header class="header" id="top"><div class="nav-wrap">
+<a class="logo" href="#home" aria-label="Sushi Kai home"><img src="assets/logo.webp" alt="Sushi Kai logo"></a>
+<nav id="nav" aria-label="Main navigation">
+<a href="#home" class="active">Home</a><a href="our-story.html" data-section="story">Our Story</a><a href="#menu">Menu</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#contact">Contact Us</a>
+</nav>
+<button type="button" class="btn small primary desktop-reserve" data-reserve="choose">Reserve a table</button>
+<button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+</div></header>
+<main id="main">
+<section id="home" class="hero">
+<div class="hero-imagery"><img src="assets/h3.jpg" alt="Sushi Kai's Karapincha Dragon Roll served on a ceramic platter" fetchpriority="high"></div>
+<div class="hero-inner"><div class="hero-copy"><p class="eyebrow"><span></span> Japanese fusion cuisine · Sri Lanka</p>
+<h1>A taste of Japan.<br><em>A touch of Sri Lanka.</em></h1>
+<p class="hero-description">Japanese traditions meet bold island flavours. Discover thoughtfully crafted sushi, comforting bowls and unforgettable moments around the table.</p>
+<div class="actions"><a class="btn primary" href="#menu">Explore the menu</a><button class="btn outline" data-reserve="choose">Reserve a table</button></div>
+<div class="hero-detail"><span class="detail-rule"></span> Est. 2015 <span class="dot"></span> Colombo · Thalawathugoda · Nawala</div></div>
+<div class="hero-stamp" aria-hidden="true"><span>和</span><small> harmony</small></div></div>
+<div class="hero-caption"><span>Karapincha Dragon Roll</span><small>A Sushi Kai signature</small></div>
+</section>
+<div class="strip"><span>寿司 <b>Sushi &amp; Sashimi</b></span><i></i><span>ラーメン <b>Ramen &amp; Bowls</b></span><i></i><span>おもてなし <b>Japanese Hospitality</b></span></div>
+<section class="section story" id="story"><div class="shell story-layout">
+<div class="story-image"><img src="assets/06.jpg" alt="Sushi Kai's original Jawatta Road storefront in 2016" loading="lazy"><div class="story-year"><strong>2015</strong><span>Our beginnings</span></div><div class="image-note">Sushi Kai, Jawatta Road · 2016</div></div>
+<div class="story-copy"><p class="eyebrow dark"><span></span> Our story <span class="kanji">物語</span></p><h2>Rooted in Japan.<br><em>Made for Sri Lanka.</em></h2><p>Our story began in September 2015 on Jawatta Road in Colombo. Founder Pasindu Peiris set out to bring Japanese cuisine to local diners, while embracing the familiar flavours of Sri Lanka.</p><p>From traditional favourites to creative fusion rolls, Sushi Kai has grown around a love of good food and a belief that every meal is an opportunity to share something special.</p><div class="timeline"><div><strong>2015</strong><span>Our first restaurant opens in Colombo.</span></div><div><strong>2025</strong><span>We celebrate ten years of Japanese fusion.</span></div><div><strong>Today</strong><span>Sushi Kai and The Bamboo Garden, one restaurant family.</span></div></div><a class="text-link" href="our-story.html">Read our story</a></div>
+</div></section>
+<section class="section restaurants" id="restaurants"><div class="shell"><div class="section-heading light"><div><p class="eyebrow"><span></span> Our restaurant group</p><h2>Two concepts.<br><em>One love for food.</em></h2></div><p>Choose the experience that suits your occasion, from Japanese fusion favourites to broader Asian flavours.</p></div>
+<div class="restaurant-grid"><article class="restaurant-card kai-card"><div class="restaurant-photo"><img src="assets/01.jpg" alt="Sushi Kai salmon and avocado sushi rolls" loading="lazy"></div><div class="restaurant-body"><span class="label">Japanese fusion</span><h3>Sushi Kai</h3><p>Signature sushi rolls, sashimi, ramen and Japanese comfort food. Visit us in Colombo or Thalawathugoda.</p><button class="btn primary" data-reserve="choose">Reserve at Sushi Kai</button><a class="text-link" href="menu-viewer.html?restaurant=kai">Browse the menu</a></div></article>
+<article class="restaurant-card bamboo-card"><div class="bamboo-art" aria-hidden="true"><div class="bamboo-outline"></div><span class="bamboo-kanji">竹</span><span>THE BAMBOO GARDEN</span><small>BY SUSHI KAI</small></div><div class="restaurant-body"><span class="label">Asian fusion · Nawala</span><h3>The Bamboo Garden</h3><p>Explore a broader table of Asian flavours, including Japanese, Chinese, Thai and Sri Lankan influences.</p><button class="btn primary" data-reserve="bamboo">Reserve at Bamboo Garden</button><a class="text-link" href="menu-viewer.html?restaurant=bamboo">Browse the menu</a></div></article></div>
+</div></section>
+<section class="section menu-section" id="menu"><div class="shell"><div class="section-heading"><div><p class="eyebrow dark"><span></span> From our kitchen <span class="kanji">献立</span></p><h2>Flavours worth<br><em>coming back for.</em></h2></div><p>Explore the full menu at each of our restaurants. Browse every page, including dishes and prices, right here on the website.</p></div>
+<div class="menu-document-grid">
+  <article class="menu-document-card">
+    <a class="menu-document-cover kai-menu-cover" href="menu-viewer.html?restaurant=kai" aria-label="View Sushi Kai menu online"><img src="assets/menus/kai/cover.jpg" alt="Sushi Kai official menu cover" width="420" height="594" loading="lazy"></a>
+    <div class="menu-document-copy"><span class="label">Japanese fusion</span><h3>Sushi Kai</h3><p>Signature rolls, sushi, sashimi, warming Japanese dishes and more.</p><span class="menu-document-meta">20 pages · Full menu</span><a class="btn primary" href="menu-viewer.html?restaurant=kai">View menu online</a><a class="text-link" href="assets/menus/kai-menu.pdf" target="_blank" rel="noopener">Open PDF</a></div>
+  </article>
+  <article class="menu-document-card">
+    <a class="menu-document-cover bamboo-menu-cover" href="menu-viewer.html?restaurant=bamboo" aria-label="View Bamboo Garden menu online"><img src="assets/menus/bamboo/cover.jpg" alt="The Bamboo Garden official menu cover" width="420" height="594" loading="lazy"></a>
+    <div class="menu-document-copy"><span class="label">Asian fusion</span><h3>The Bamboo Garden</h3><p>Explore appetisers, signature mains and Asian fusion favourites.</p><span class="menu-document-meta">10 pages · Full menu</span><a class="btn primary" href="menu-viewer.html?restaurant=bamboo">View menu online</a><a class="text-link" href="assets/menus/bamboo-menu.pdf" target="_blank" rel="noopener">Open PDF</a></div>
+  </article>
+</div>
+<div class="featured-menu" id="featured-dishes">
+  <div class="featured-heading">
+    <div><p class="eyebrow dark"><span></span> Featured dishes</p><h3>A taste of <em>our favourites.</em></h3></div>
+    <p>Explore a handpicked selection from each restaurant, then open the full menu above to discover more.</p>
+  </div>
+  <div class="menu-toolbar">
+    <div class="brand-tabs" role="group" aria-label="Choose restaurant">
+      <button class="brand-tab selected" type="button" data-featured-brand="kai" aria-pressed="true">Sushi Kai</button>
+      <button class="brand-tab" type="button" data-featured-brand="bamboo" aria-pressed="false">Bamboo Garden</button>
+    </div>
+    <label class="search-box"><span aria-hidden="true">⌕</span><input id="featured-search" type="search" placeholder="Find a dish…" aria-label="Search featured dishes" autocomplete="off"></label>
+  </div>
+  <div class="category-tabs" id="featured-categories" role="group" aria-label="Filter featured dishes"></div>
+  <div class="menu-grid" id="featured-grid" aria-live="polite"></div>
+  <p class="featured-note">Prices in LKR as listed in the menus (R = regular, L = large). A 10% service charge will be added. Photos are menu and restaurant imagery; presentation may vary.</p>
+</div>
+</div></section>
+<section class="section services" id="services"><div class="shell"><div class="section-heading"><div><p class="eyebrow dark"><span></span> The experience</p><h2>Make it <em>your moment.</em></h2></div><p>Whether you're joining us for lunch, a celebration, or bringing Japanese flavours home, there's a way to enjoy Sushi Kai.</p></div>
+<div class="service-grid">
+<article><span class="service-icon" aria-hidden="true">食</span><h3>Dine in</h3><p>Settle in for a meal with family, friends or someone special. Explore our restaurants and pick your table.</p><button class="text-link" data-reserve="choose">Book your visit</button></article>
+<article><span class="service-icon" aria-hidden="true">弁</span><h3>Takeaway &amp; delivery</h3><p>Enjoy favourites at home. Contact your chosen restaurant to check takeaway and delivery availability.</p><a class="text-link" href="faq.html#takeaway">Ask about takeaway</a></article>
+<article><span class="service-icon" aria-hidden="true">宴</span><h3>Group dining</h3><p>Planning a birthday, reunion or special gathering? Speak with the team to discuss dining options and arrangements.</p><button class="text-link" data-reserve="bamboo" data-purpose="group">Enquire for your group</button></article>
+</div></div></section>
+<section class="section gallery" id="gallery"><div class="shell"><div class="section-heading light"><div><p class="eyebrow"><span></span> A closer look <span class="kanji">写真</span></p><h2>Every plate,<br><em>a little art.</em></h2></div><p>A glimpse into the colour, detail and creativity of Sushi Kai's Japanese fusion cuisine.</p></div>
+<div class="gallery-grid"><button class="gallery-item tall" data-image="assets/h0.jpg" data-caption="Sashimi platter"><img src="assets/h0.jpg" alt="Colourful sashimi platter by Sushi Kai" loading="lazy"><span>Sashimi platter <b>+</b></span></button>
+<button class="gallery-item" data-image="assets/00.jpg" data-caption="Spicy seafood ramen"><img src="assets/00.jpg" alt="Spicy seafood ramen with noodles lifted by chopsticks" loading="lazy"><span>Spicy seafood ramen <b>+</b></span></button>
+<button class="gallery-item" data-image="assets/04.jpg" data-caption="Fusion maki rolls"><img src="assets/04.jpg" alt="Sushi Kai fusion maki rolls with colourful toppings" loading="lazy"><span>Fusion maki <b>+</b></span></button>
+<button class="gallery-item" data-image="assets/h5.jpg" data-caption="Assorted nigiri"><img src="assets/h5.jpg" alt="Assorted nigiri on a white platter" loading="lazy"><span>Assorted nigiri <b>+</b></span></button>
+<button class="gallery-item" data-image="assets/02.jpg" data-caption="Japanese bento"><img src="assets/02.jpg" alt="Red Japanese bento box containing sushi and sashimi" loading="lazy"><span>Japanese bento <b>+</b></span></button></div>
+<a href="https://www.instagram.com/sushi.kai/" target="_blank" rel="noopener" class="btn outline gallery-cta">More on Instagram · @sushi.kai</a>
+</div></section>
+<section class="section contact" id="contact"><div class="shell"><div class="section-heading"><div><p class="eyebrow dark"><span></span> Visit us <span class="kanji">予約</span></p><h2>Good food.<br><em>Great company.</em></h2></div><p>Choose your restaurant and request a reservation through WhatsApp. Our team will confirm availability directly.</p></div>
+<div class="location-grid" id="locations"></div>
+<div class="faq-entry"><p>Questions about your visit, the menu or takeaway?</p><a class="text-link" href="faq.html">Frequently asked questions</a></div>
+
+</div></section>
+</main>
+<footer><div class="shell footer-top"><div><img src="assets/logo.webp" alt="Sushi Kai" width="120" height="120"><p>Japanese fusion cuisine.<br>Made for Sri Lanka.</p></div><div><h3>Explore</h3><a href="our-story.html">Our story</a><a href="#restaurants">Our restaurants</a><a href="#menu">Menu</a><a href="#services">Services</a><a href="#gallery">Gallery</a></div><div><h3>Connect</h3><a href="#contact">Find a restaurant</a><a href="faq.html">Frequently asked questions</a><button data-reserve="choose" class="plain-link">Reserve a table</button></div></div>
+<div class="shell footer-bottom"><span>© <span id="year">2026</span> Sushi Kai</span><small>Preview content · <a href="sources.html">Sources &amp; credits</a></small><a href="#cover">Back to top ↑</a></div></footer>
+<button class="floating-reserve" data-reserve="choose" aria-label="Reserve via WhatsApp"><span aria-hidden="true">◉</span> Reserve</button>
+<dialog id="reservation-dialog" aria-labelledby="reservation-title"><form id="reservation-form"><button class="close-dialog" type="button" aria-label="Close reservation" data-close>×</button><p class="eyebrow dark"><span></span> Reservations &amp; enquiries</p><h2 id="reservation-title">Your table awaits.</h2><p id="reservation-intro">Choose a restaurant and send your request directly through WhatsApp.</p>
+<label>Restaurant<select name="restaurant" id="restaurant-select" required></select></label>
+<div id="booking-fields"><div class="form-row"><label>Date<input type="date" name="date" id="booking-date" required></label><label>Time<input type="time" name="time" value="19:00" required></label></div>
+<div class="form-row"><label>Guests<select name="guests" required><option value="1">1 guest</option><option value="2" selected>2 guests</option><option value="3">3 guests</option><option value="4">4 guests</option><option value="5">5 guests</option><option value="6">6 guests</option><option value="7">7 guests</option><option value="8">8 guests</option><option value="9+">9+ guests</option></select></label><label>Your name<input type="text" name="name" placeholder="Name" autocomplete="name"></label></div></div>
+<label id="message-label">Additional notes (optional)<textarea name="message" rows="3" placeholder="Any special requests?"></textarea></label>
+<div class="reservation-contact" id="reservation-contact" aria-live="polite"></div><button class="btn primary full" type="submit" id="send-request">Continue to WhatsApp</button><a id="reservation-call" class="text-link call-fallback" hidden>Prefer to call?</a><p class="small-print">Your table is not confirmed until the restaurant replies. No payment or personal information is stored on this site.</p>
+</form></dialog>
+<dialog id="lightbox" aria-label="Gallery image"><button class="lightbox-close" aria-label="Close image" data-close>×</button><button class="lightbox-prev" aria-label="Previous photo">‹</button><figure><img src="assets/h0.jpg" alt=""><figcaption></figcaption></figure><button class="lightbox-next" aria-label="Next photo">›</button></dialog>
+</body></html>
