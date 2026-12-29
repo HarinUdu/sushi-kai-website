@@ -206,60 +206,101 @@ body.entrance-visible .floating-reserve{opacity:0;visibility:hidden;pointer-even
 @media(max-height:570px){.entrance-frame{inset:14px}.entrance-top{top:28px;left:28px;right:28px}.entrance-line{bottom:10%;font-size:1.2rem}.entrance-scroll-icon{height:26px}.entrance-skip{bottom:28px;right:28px}.entrance-progress{bottom:32px}}
 @media(prefers-reduced-motion:reduce){.entrance.is-animated{height:100vh;height:100svh}.entrance-scroll-icon i{animation:none}.entrance-progress{display:none!important}}
 
-/* Sushi Kai — true black, antique gold and Japanese lacquer red.
-   The dragon, brand logo, menu page artwork, imagery and layout remain unchanged. */
-:root{--lacquer:#a62d2a;--lacquer-hover:#832220;--gold:#e7b95c;--gold-bright:#f2cb78;--surface:#000;--field:#000;--line:#59463b;color-scheme:dark}
-body{background:var(--cream)}
-::selection{background:var(--lacquer);color:#fff}
-.header{border-bottom-color:#5b3d28}
-.header nav a:hover,.header nav a.active{color:var(--gold-bright)}
-.header nav a.active:after{background:var(--gold)}
-.primary{background:var(--lacquer);border-color:#bd413b;color:#fff}
-.primary:hover{background:var(--lacquer-hover);border-color:#e6a566}
-.outline{border-color:#a88248;color:var(--gold-bright)}
-.outline:hover{background:var(--gold);border-color:var(--gold);color:#18100a}
-.dark-btn{background:var(--gold);border-color:var(--gold);color:#21160d}
-.dark-btn:hover{background:var(--gold-bright);border-color:var(--gold-bright);color:#21160d}
+/* Koi palette — inspired by the supplied seven-colour reference.
+   Exact reference colours are defined below; lighter gold/ivory text is used
+   for accessible contrast. The restaurant brand, photos and layout are unchanged. */
+:root{
+  --sinister:#10130d; --underworld:#23281a; --vermilion:#b81d0c;
+  --mallard:#3b442f; --olive:#615e42; --prune:#741e0f; --antique:#9a835b;
+  --ink:#f6efe3; --dark:var(--sinister); --deep:var(--underworld);
+  --cream:var(--sinister); --paper:var(--sinister); --surface:var(--underworld);
+  --field:var(--sinister); --muted:#cbc9bb; --line:var(--olive);
+  --gold:#c8b795; --gold-bright:#e3d3b5; --teal:var(--gold); --mint:var(--antique);
+  --lacquer:var(--vermilion); --lacquer-hover:var(--prune); color-scheme:dark
+}
+body{background:var(--sinister);color:var(--ink)}
+::selection{background:var(--vermilion);color:white}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.featured-menu button:focus-visible,.featured-menu input:focus-visible{outline-color:var(--gold-bright)}
+/* Original black logo backdrop is retained to keep the teal dragon seamless. */
+.header,.reader-header,footer{background:#000;border-color:var(--olive)}
+.header nav a,.footer-top a:not(.logo),.plain-link{color:#d1cbbd}
+.header nav a:hover,.header nav a.active,.footer-top a:hover,.plain-link:hover{color:var(--gold-bright)}
+.header nav a.active:after{background:var(--vermilion);height:2px}
+@media(max-width:820px){.header nav{background:var(--sinister);border-top-color:var(--olive)}.header nav a{border-bottom-color:var(--mallard)}}
+.primary{background:var(--vermilion);border-color:var(--vermilion);color:white}
+.primary:hover{background:var(--prune);border-color:var(--antique)}
+.outline{border-color:var(--antique);color:var(--gold-bright)}
+.outline:hover,.dark-btn{background:var(--gold);border-color:var(--gold);color:var(--sinister)}
+.dark-btn:hover{background:var(--gold-bright);border-color:var(--gold-bright);color:var(--sinister)}
 .eyebrow,.eyebrow.dark,.label,.menu-content .label,.menu-document-copy .label,.location-card .label{color:var(--gold)}
+.eyebrow>span:first-child,.detail-rule{background:var(--antique)}
 .hero h1 em,.light h2 em,.story-hero-copy h1 em{color:var(--gold-bright)}
-.hero-stamp{border-color:#d9ad61;color:#f4d195}
-.hero-caption{border-left-color:var(--lacquer)}
-.strip{background:#361816;border-top:1px solid #7d342a;border-bottom:1px solid #7d342a;color:var(--gold-bright)}
-.strip b{color:#f3dfc5}
-.strip i{background:#965342}
-.story-year{background:var(--lacquer);color:#fff}
-.story-image:before,.story-hero-photo:before{border-color:#ab854e}
-.restaurants,.gallery{background:#000;color:var(--ink)}
-.restaurant-card,.menu-card,.location-card,.menu-document-card,.faq-contact-card{background:var(--surface);border-color:var(--line)}
+.hero{background:var(--sinister)}
+.hero-imagery:after{background:linear-gradient(90deg,#10130d 0%,rgba(16,19,13,.9) 9%,rgba(16,19,13,.32) 42%,transparent 72%),linear-gradient(0deg,rgba(16,19,13,.66),transparent 34%)}
+@media(max-width:820px){.hero-imagery:after{background:linear-gradient(90deg,#10130d 0%,#10130db8 22%,#10130d22 80%),linear-gradient(0deg,#10130d66,transparent 40%)}}
+@media(max-width:590px){.hero-imagery:after{background:linear-gradient(180deg,#10130d 0%,#10130d55 21%,transparent 70%,#10130d55 100%)}}
+.hero-stamp{border-color:var(--antique);color:var(--gold-bright);background:#10130db8}
+.hero-caption{background:#10130dd9;border-left-color:var(--vermilion)}
+.strip{background:var(--prune);border-top:1px solid var(--vermilion);border-bottom:1px solid var(--vermilion);color:var(--gold-bright)}
+.strip b{color:var(--ink)}
+.strip i{background:var(--antique)}
+.story-year{background:var(--prune);border-top:2px solid var(--vermilion);color:white}
+.story-image:before,.story-hero-photo:before{border-color:var(--antique)}
+.timeline{border-color:var(--olive)}
+.story-hero-photo figcaption{background:#10130de6;border-left-color:var(--vermilion)}
+.restaurants,.gallery{
+  background:radial-gradient(ellipse at 85% 10%,#23281a 0%,#10130d 78%);
+  color:var(--ink);border-top:1px solid var(--mallard);border-bottom:1px solid var(--mallard)
+}
+.restaurants:before,.gallery:before{opacity:.065;background:radial-gradient(circle at 0 100%,transparent 0 22px,#9a835b 23px 24px,transparent 25px 34px,#9a835b 35px 36px,transparent 37px) 0 0/68px 34px}
+.restaurant-card,.menu-card,.location-card,.menu-document-card,.faq-contact-card{background:var(--surface);border-color:var(--olive)}
+.restaurant-card:hover,.menu-card:hover,.menu-document-card:hover{border-color:var(--antique)}
+.bamboo-art{background:radial-gradient(ellipse at center,var(--mallard),var(--underworld) 55%,var(--sinister));color:var(--gold-bright)}
+.bamboo-art:before,.bamboo-art:after{background:repeating-linear-gradient(82deg,transparent 0 17px,var(--antique) 18px 20px,transparent 21px 34px)}
+.bamboo-outline{border-color:#9a835b77}
 .restaurant-body .text-link,.menu-price,.featured-menu .menu-content .menu-price,.subpage .sub-back,.subpage .sub-back.dark-back,.text-link,.credits a{color:var(--gold-bright)}
-.text-link:hover,.restaurant-body .text-link:hover{color:#fff1d0}
-.menu-section,.story-origins,.faq-body{background:var(--paper)}
-.menu-document-cover{background:radial-gradient(ellipse at center,#141414,#000)}
-.kai-menu-cover{background:radial-gradient(ellipse at center,#121212,#000)}
-.brand-tabs,.reader-links{background:#000;border:1px solid var(--line)}
-.brand-tab,.reader-brand{color:#e2d5c1}
-.brand-tab.selected,.reader-brand.selected{background:var(--lacquer);color:white}
-.category-tabs button.selected{background:#42231e;border-color:#c36f41;color:var(--gold-bright)}
+.text-link:hover,.restaurant-body .text-link:hover{color:var(--ink)}
+.menu-section,.story-origins,.faq-body{background:var(--sinister)}
+.menu-document-cover{background:radial-gradient(ellipse at center,var(--mallard),var(--sinister))}
+.kai-menu-cover{background:radial-gradient(ellipse at center,var(--underworld),var(--sinister))}
+.brand-tabs,.reader-links{background:var(--underworld);border:1px solid var(--olive)}
+.brand-tab,.reader-brand{color:var(--gold-bright)}
+.brand-tab.selected,.reader-brand.selected{background:var(--vermilion);color:white}
+.category-tabs button{color:#cbc9bb;border-color:var(--olive)}
+.category-tabs button.selected{background:var(--mallard);border-color:var(--antique);color:var(--ink)}
 .category-tabs button:hover{border-color:var(--gold)}
-.search-box,.faq-search input,#reservation-form input,#reservation-form select,#reservation-form textarea,.faq-contact-card select,.faq-contact-card textarea,.reader-page-label select{background:var(--field);color:var(--ink);border-color:#80644e}
+.search-box,.faq-search input,#reservation-form input,#reservation-form select,#reservation-form textarea,.faq-contact-card select,.faq-contact-card textarea,.reader-page-label select{background:var(--field);color:var(--ink);border-color:var(--olive)}
 .search-box input{color:var(--ink)}
-input::placeholder,textarea::placeholder{color:#b4a89c;opacity:1}
-.services{background:#000}
+input::placeholder,textarea::placeholder{color:#c2bfb1;opacity:1}
+.services{background:var(--underworld);border-block:1px solid var(--mallard)}
+.service-grid,.service-grid article+article{border-color:var(--olive)}
 .service-icon{color:var(--gold)}
-.location-card:before{background:var(--lacquer)}
+.gallery-item{background:var(--sinister)}
+.location-card:before{background:var(--vermilion)}
 .location-card .phone{color:var(--gold-bright)}
-.floating-reserve{background:var(--lacquer);border-color:#d9ad61;color:white}
-.floating-reserve:hover{background:var(--lacquer-hover)}
-.reservation-contact{border-left-color:var(--lacquer);background:#38221c;color:var(--gold-bright)}
+.floating-reserve{background:var(--vermilion);border-color:var(--antique);color:white}
+.floating-reserve:hover{background:var(--prune)}
+.footer-bottom{border-color:var(--mallard)}
+dialog{background:var(--underworld);border-color:var(--olive)}
+dialog::backdrop{background:#10130de6}
+.reservation-contact{border-left-color:var(--vermilion);background:var(--mallard);color:var(--gold-bright)}
 .close-dialog{color:var(--ink)}
-.reader-pdf{background:var(--lacquer);border-color:#bd413b}
-.reader-control:not(:disabled):hover,.reader-pdf:hover{background:var(--lacquer-hover)}
+.reader-shell,.reader-frame{background:var(--sinister);border-color:var(--olive)}
+.reader-toolbar,.reader-footer,.reader-control{background:var(--underworld);border-color:var(--olive)}
+.reader-frame{scrollbar-color:var(--antique) var(--sinister)}
+.reader-pdf{background:var(--vermilion);border-color:var(--vermilion)}
+.reader-control:not(:disabled):hover,.reader-pdf:hover{background:var(--prune)}
+.faq-hero{background:var(--underworld)}
 .faq-item[open] summary{color:var(--gold-bright)}
+.faq-item summary>span{color:var(--gold)}
+.faq-direct,#faq-direct-links a{border-color:var(--olive)}
+.faq-note{background:var(--sinister)}
+/* Dark opening cover preserves the supplied particle dragon on pure black. */
 .entrance,.entrance-stage{background:#000}
-.entrance-frame{border-color:#b38b4a55}
-.entrance-reserve{background:#711f1dde;color:#fff;border-color:#d3a254}
-.entrance-reserve:hover{background:var(--lacquer);border-color:var(--gold)}
-.entrance-location,.entrance-menu,.entrance-skip{color:#eadac2}
-.entrance-scroll-icon{border-color:#e4bd73}
+.entrance-frame{border-color:#9a835b60}
+.entrance-reserve{background:var(--prune);color:white;border-color:var(--antique)}
+.entrance-reserve:hover{background:var(--vermilion);border-color:var(--gold)}
+.entrance-location,.entrance-menu,.entrance-skip{color:var(--gold-bright)}
+.entrance-scroll-icon{border-color:var(--antique)}
 .entrance-scroll-icon i,.entrance-progress span{background:var(--gold)}
-.skip:focus{background:#000;color:var(--ink)}
+.skip:focus{background:var(--sinister);color:var(--ink)}
