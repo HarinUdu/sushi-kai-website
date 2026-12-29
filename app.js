@@ -23,7 +23,7 @@ function makeLocations(){
 makeLocations();
 const dialog=qs("#reservation-dialog"), form=qs("#reservation-form"), restaurantSelect=qs("#restaurant-select"), dateInput=qs("#booking-date");
 const purposes={
- reservation:{title:"Your table awaits.",intro:"Choose a restaurant and send your reservation request directly through WhatsApp.",button:"Continue to WhatsApp",placeholder:"Any special requests?"},
+ reservation:{title:"Your table awaits.",intro:"Choose Jawatte, Thalawathugoda or The Bamboo Garden and send your reservation request directly through WhatsApp.",button:"Continue to WhatsApp",placeholder:"Any special requests?"},
  menu:{title:"Explore the full menu.",intro:"Ask your chosen restaurant for the current menu, prices and availability.",button:"Request menu via WhatsApp",placeholder:"Specific dishes or dietary requirements?"},
  takeaway:{title:"Take the flavours home.",intro:"Ask your chosen restaurant about takeaway or delivery availability.",button:"Enquire via WhatsApp",placeholder:"Tell us what you have in mind."},
  group:{title:"Gather around the table.",intro:"Talk to the restaurant about your group, celebration or occasion.",button:"Enquire via WhatsApp",placeholder:"Tell us the occasion and approximate group size."}

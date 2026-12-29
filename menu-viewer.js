@@ -9,6 +9,7 @@ let currentPage=1,zoom=100;
 const selector=$("page-number"), frame=$("reader-frame"), image=$("reader-image");
 $("reader-title").textContent=menu.title;
 document.title=menu.title+" | Menu reader";
+if(brand==="bamboo")$("reader-location-note").textContent="Sushi Kai’s Japanese fusion cuisine is also available at The Bamboo Garden in Nawala. You can browse both restaurant menus using the tabs above.";
 $("open-pdf").href=menu.pdf;
 $("reader-reserve").href="index.html?reserve="+(brand==="bamboo"?"bamboo":"choose")+"#contact";
 $("page-total").textContent=" / "+menu.pages;
